@@ -3,7 +3,7 @@ numbers[1] = 10;
 console.log(numbers);
 
 let strings = ["apple", "banana", "cherry"];
-strings.push("orange");
+strings[strings.length] = "orange";
 console.log(strings);
 
 let numsForSum = [2, 4, 6, 8];
